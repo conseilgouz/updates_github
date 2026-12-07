@@ -14,7 +14,7 @@
 		<targetplatform name="joomla" version="((5\.(0|1|2|3|4|5|6|7|8|9))|(6\.(0|1|2|3|4|5|6|7|8|9)))"/>
         <supported_databases mysql="8.0" mariadb="10.6" />		
         <php_minimum>8.1</php_minimum>
-		<changelogurl>https://raw.githubusercontent.com/conseilgouz/plg_system_cghmanifest/master/cgmanifest_changelog.xml</changelogurl>
+		<changelogurl>https://raw.githubusercontent.com/conseilgouz/plg_system_cgmanifest/master/cgmanifest_changelog.xml</changelogurl>
 		<sha256>54ab1ee9043452d2f13f5123d6f857a72f3857090ea1197d78b6fe6bcf9239ea</sha256>
 	</update>
 </updates>
