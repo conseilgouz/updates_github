@@ -6,15 +6,15 @@
 		<element>cgmanifest</element>
 		<type>plugin</type>
 		<folder>system</folder>		
-		<version>1.0.4</version>
+		<version>1.0.5</version>
 		<client>site</client>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/conseilgouz/plg_system_cgmanifest/archive/refs/tags/1.0.4.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/conseilgouz/plg_system_cgmanifest/archive/refs/tags/1.0.5.zip</downloadurl>
 		</downloads>
 		<targetplatform name="joomla" version="((5\.(0|1|2|3|4|5|6|7|8|9))|(6\.(0|1|2|3|4|5|6|7|8|9)))"/>
         <supported_databases mysql="8.0" mariadb="10.6" />		
         <php_minimum>8.1</php_minimum>
 		<changelogurl>https://raw.githubusercontent.com/conseilgouz/plg_system_cgmanifest/master/cgmanifest_changelog.xml</changelogurl>
-		<sha256>2b9073b4a4314d9e10b6f5b7588cee73e6f2e6e02ec966596461fa23572eadb5</sha256>
+		<sha256>bfbdd6e730c199bbd15f233caa4eb1f01e3daadbbc227bc41eca0e5b20e2c1a5</sha256>
 	</update>
 </updates>
