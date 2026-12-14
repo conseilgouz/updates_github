@@ -23,15 +23,15 @@
         <type>plugin</type>
         <folder>content</folder>
         <client>site</client>
-        <version>6.1.19</version>
+        <version>6.1.20</version>
         <downloads>
-        <downloadurl type="full" format="zip">https://github.com/conseilgouz/up/releases/download/6.1.19/plg_content_up-v6.1.19.zip</downloadurl>
+        <downloadurl type="full" format="zip">https://github.com/conseilgouz/up/releases/download/6.1.20/plg_content_up-v6.1.20.zip</downloadurl>
         </downloads>
         <security>0</security>
         <maintainer>LOMART</maintainer>
         <maintainerurl>https://up.lomart.fr</maintainerurl>
         <targetplatform name="joomla" version="((5\.(2|3|4))|(6\.(0|1|2|3|4)))"/>
-        <sha256>f6cdb42020a40fe1c6aacfec941691c9602060ef311719284aeac730938a1fc5</sha256>
+        <sha256>4136f00648bd744176bf9d1e639ad922dc0b66c037ecf8600120016a7aa2d5fc</sha256>
         <changelogurl>https://raw.githubusercontent.com/conseilgouz/up/UP6/plg_content_up_changelog.xml</changelogurl>
     </update>
 </updates>
