@@ -31,9 +31,9 @@
 		<name>CG Secure</name>
 		<element>com_cgsecure</element>
 		<type>component</type>
-		<version>4.2.1</version>
+		<version>4.2.2</version>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/conseilgouz/pkg_cgsecure_j4/archive/refs/tags/4.2.1.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/conseilgouz/pkg_cgsecure_j4/archive/refs/tags/4.2.2.zip</downloadurl>
 		</downloads>
 		<changelogurl>https://raw.githubusercontent.com/conseilgouz/pkg_cgsecure_j4/master/com_cgsecure_changelog.xml</changelogurl>	
 		<maintainer>ConseilGouz</maintainer>
@@ -41,6 +41,6 @@
         <supported_databases mysql="8.0" mariadb="10.6" />		
         <php_minimum>8.1</php_minimum>
 		<targetplatform name="joomla" version="((5\.(0|1|2|3|4|5|6|7|8|9))|(6\.(0|1|2|3)))"/>
-		<sha256>01342a397a24b2cffad3f122f4c15d3fc4ec6af3e02f4240efbaa137139a2df0</sha256>
+		<sha256>7d38fb4e138f263c6eee356adddcf7459b7a09503931c128936725e013559b8e</sha256>
 	</update>
 </updates>
